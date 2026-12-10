@@ -1,5 +1,5 @@
-import { ClientSession } from './session.js';
-import { WorldRenderer } from './renderer.js';
+import type { ClientSession } from './session.js';
+import type { WorldRenderer } from './renderer.js';
 
 /**
  * Input Controller for MyVirtualCommunity (Milestone 30 / 53).

@@ -1,10 +1,10 @@
-import {
+import { findInspectableEntity } from './projections.js';
+import type {
   PresentationModel,
   InspectableEntity,
-  findInspectableEntity,
   ClientAffordance,
 } from './projections.js';
-import { ClientSessionState } from './session.js';
+import type { ClientSessionState } from './session.js';
 
 interface ClickableRegion {
   x: number;

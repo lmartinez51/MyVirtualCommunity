@@ -1,9 +1,11 @@
 import { ApiClient } from './api-client.js';
 import {
-  PresentationModel,
   createPresentationModel,
-  InspectableEntity,
   findInspectableEntity,
+} from './projections.js';
+import type {
+  PresentationModel,
+  InspectableEntity,
   ObservablePendingOrder,
 } from './projections.js';
 
